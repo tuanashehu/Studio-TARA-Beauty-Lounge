@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+  <title>Artikuj | TARA Beauty Lounge</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* RESET & GLOBAL */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Poppins', sans-serif; background: #FDF7F0; color: #2C2C2C; }
+
+    /* HEADER */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .navbar .logo { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 800; color: #CBA135; text-decoration: none; }
+    .menu { list-style: none; display: flex; gap: 25px; }
+    .menu li a { text-decoration: none; color: #2C2C2C; font-weight: 500; transition: 0.3s; }
+    .menu li a:hover { color: #CBA135; }
+
+    /* HERO SECTION */
+    .hero { text-align: center; padding: 80px 20px 40px; }
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: 48px; margin-bottom: 10px; color: #2C2C2C; }
+    .hero p { font-size: 18px; color: #555; max-width: 600px; margin: auto; }
+
+    /* ARTIKUJ SECTION */
+    .articles { max-width: 1200px; margin: auto; padding: 40px 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+    .article-card { background: #fff; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.1); overflow: hidden; transition: transform 0.3s, box-shadow 0.3s; }
+    .article-card img { width: 100%; height: 200px; object-fit: cover; }
+    .article-content { padding: 20px; }
+    .article-content h3 { font-family: 'Playfair Display', serif; font-size: 22px; margin-bottom: 12px; color: #2C2C2C; }
+    .article-content p { font-size: 16px; color: #555; line-height: 1.6; margin-bottom: 15px; }
+    .article-content a { text-decoration: none; color: #CBA135; font-weight: 600; transition: 0.3s; }
+    .article-content a:hover { color: #2C2C2C; }
+    .article-card:hover { transform: translateY(-8px); box-shadow: 0 15px 30px rgba(203,161,53,0.2); }
+
+    /* FOOTER */
+    footer { background: #FDF7F0; padding: 40px 20px; text-align: center; border-top: 1px solid rgba(203,161,53,0.3); }
+    footer p { font-size: 14px; color: #2C2C2C; }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .menu { flex-direction: column; gap: 15px; }
+      .hero h1 { font-size: 36px; }
+    }
+    @media (max-width: 480px) {
+      .articles { grid-template-columns: 1fr; }
+      .article-card img { height: 180px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+  <div class="logo">
+    <img src="img/logo.jpg" alt="TARA Logo" class="logo-img">
+    <a href="index.html" class="logo-text">
+      <span class="letter">T</span><span class="letter">A</span><span class="letter">R</span><span class="letter">A</span>
+      <span class="letter space"></span>
+      <span class="letter small">B</span><span class="letter">e</span><span class="letter">a</span><span class="letter">u</span>
+      <span class="letter">t</span><span class="letter">y</span>
+      <span class="letter space"></span>
+      <span class="letter small">L</span><span class="letter">o</span><span class="letter">u</span><span class="letter">n</span><span class="letter">g</span><span class="letter">e</span>
+    </a>
+  </div>
+
+  <nav>
+    <ul class="menu">
+      <li><a href="index.html" class="active">Faqja Kryesore</a></li>
+      <li><a href="rrethnesh.html">Rreth Salonit</a></li>
+      <li><a href="sherbimet.html">Shërbimet</a></li>
+      <li><a href="artikujt.html">Artikuj</a></li>
+      <li><a href="kontakto.html">Na Kontaktoni</a></li>
+    </ul>
+  </nav>
+</header>
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Artikujt Tanë</h1>
+    <p>Zbuloni këshilla bukurie, trendet më të fundit dhe informacione të dobishme për flokët, qerpikët dhe vetullat tuaja.</p>
+  </section>
+
+  <!-- ARTIKUJ -->
+  <section class="articles" id="artikuj">
+    <div class="article-card">
+      <img src="img/12.jpg" alt="Artikulli 1">
+      <div class="article-content">
+        <h3>Këshilla për qerpikët e gjatë</h3>
+        <p>Mësoni si të kujdeseni për qerpikët tuaj dhe si të përdorni serumet më efektive për volum dhe shëndet.</p>
+        <a href="#">Lexo më shumë →</a>
+      </div>
+    </div>
+    <div class="article-card">
+      <img src="img/11.jpg" alt="Artikulli 2">
+      <div class="article-content">
+        <h3>Formësimi i vetullave</h3>
+        <p>Si të arrini një formë perfekte të vetullave që i përshtatet fytyrës tuaj, duke përdorur teknika profesionale.</p>
+        <a href="#">Lexo më shumë →</a>
+      </div>
+    </div>
+    <div class="article-card">
+      <img src="img/13.webp" alt="Artikulli 3">
+      <div class="article-content">
+        <h3>Ngjyrosja dhe Laminimi</h3>
+        <p>Trendet më të fundit për ngjyrosjen dhe laminimin e vetullave që ju japin pamje të bukur dhe natyrale.</p>
+        <a href="#">Lexo më shumë →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <img src="img/logo.jpg" alt="TARA Logo" class="footer-logo">
+      <p>TARA Beauty Lounge – Eksperienca perfekte e bukurisë. Kujdes i veçantë për flokët, lëkurën dhe thonjtë tuaj.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="kreu.html">Faqja Kryesore</a></li>
+        <li><a href="rreth-nesh.html">Rreth Salonit</a></li>
+        <li><a href="produkte.html">Shërbimet</a></li>
+        <li><a href="blog.html">Artikuj</a></li>
+        <li><a href="kontakto.html">Na Kontaktoni</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+        <h4>Na Kontaktoni</h4>
+      <p>📍 Rruga Bajram Gursel Sylejmani, Ferizaj, Kosove</p>
+      <p>📞 +383 048 584 040</p>
+      <p>✉️ Liriekuka@gmail.com</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 TARA Beauty Lounge. Të gjitha të drejtat e rezervuara.</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
